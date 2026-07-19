@@ -24,7 +24,7 @@ Copy the `lit-kb/` directory to a skills location:
 - User scope: `~/.agents/skills/lit-kb/`
 - Project scope: `<project>/.agents/skills/lit-kb/`
 
-Or with the skills CLI: `npx skills add <owner>/agent-skills@lit-kb -g`
+Or with the skills CLI: `npx skills add wolvre/agent-skills@lit-kb -g`
 
 ## Requirements
 
@@ -60,7 +60,7 @@ The generated `knowledge-base/` ships its own maintenance commands (see the end 
 
 - 用户级：`~/.agents/skills/lit-kb/`
 - 项目级：`<项目>/.agents/skills/lit-kb/`
-- 或用 skills CLI：`npx skills add <owner>/agent-skills@lit-kb -g`
+- 或用 skills CLI：`npx skills add wolvre/agent-skills@lit-kb -g`
 
 ### 依赖
 

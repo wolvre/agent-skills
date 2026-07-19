@@ -13,7 +13,7 @@ A collection of agent skills. Each subdirectory is an independently installable 
 With the skills CLI, install a single skill from this repo:
 
 ```bash
-npx skills add <owner>/agent-skills@lit-kb -g
+npx skills add wolvre/agent-skills@lit-kb -g
 ```
 
 Or copy the skill directory manually:
